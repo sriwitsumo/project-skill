@@ -52,5 +52,3 @@ APA แบบนาม–ปีรองรับทั้ง **parenthetical ci
   https://www.rama.mahidol.ac.th/academic/sites/default/files/public/images/site/advancement/staff/knowledge/references/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AD%E0%B8%B4%E0%B8%87%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%99%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%AB%E0%B8%B2%20APA%207th.pdf
 
 ตรวจคู่มือสถาบันและรุ่นมาตรฐานอีกครั้งเมื่อใช้งานจริง เพราะข้อกำหนดอาจเปลี่ยนแปลง
-
-<small>Made by Sriwit Rujirawatanakul</small>

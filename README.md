@@ -7,16 +7,16 @@
 
 > ชุด Agent Skills ภาษาไทยสำหรับ Claude, ChatGPT Work และ Codex — งานวิชาการ หนังสือราชการ และโครงงานวิจัย
 
-**Claude Skill เขียนโครงงานภาษาไทย** ชุดนี้ช่วยจัดกระบวนการตั้งแต่เก็บโจทย์ก่อนเขียน ร่างบทที่ 1–3 ตรวจรายการอ้างอิง APA ไปจนถึงจัดเอกสาร Word โดยแยกเป็น 7 สกิลที่เลือกใช้ตามขั้นตอนงานได้
+**Claude Skill เขียนโครงงานภาษาไทย** ชุดนี้ช่วยจัดกระบวนการตั้งแต่เก็บโจทย์ก่อนเขียน ร่างบทที่ 1–5 ตรวจรายการอ้างอิง APA ไปจนถึงจัดเอกสาร Word โดยแยกเป็น 8 สกิลที่เลือกใช้ตามขั้นตอนงานได้
 
-ออกแบบเพื่อผู้เรียน ผู้สอน และผู้ทำงานภาษาไทยโดยเฉพาะ — ตั้งแต่เก็บโจทย์โครงงาน เขียนบทที่ 1–3 จัดรายการอ้างอิง ไปจนถึงจัดบรรทัด Word ให้สวยและถูกต้อง
+ออกแบบเพื่อผู้เรียน ผู้สอน และผู้ทำงานภาษาไทยโดยเฉพาะ — ตั้งแต่เก็บโจทย์โครงงาน เขียนบทที่ 1–5 จัดรายการอ้างอิง ไปจนถึงจัดบรรทัด Word ให้สวยและถูกต้อง
 
 เริ่มอ่าน: [คู่มือ Claude Skill เขียนโครงงานภาษาไทยใน GitHub](GUIDE_TH.md) · [คู่มือออนไลน์](https://project-skill-site.vercel.app/claude-skill-thai-project.html) · [วิธีติดตั้ง](https://project-skill-site.vercel.app/installation.html) · สำหรับผู้ดูแลเว็บไซต์: [project-skill-site (private)](https://github.com/sriwitsumo/project-skill-site)
 
 ## จุดเด่น
 
 - **ออกแบบเพื่อภาษาไทย:** ใช้รูปแบบภาษาไทย งานวิชาการ และบริบทการศึกษาไทยเป็นแกนหลัก
-- **ใช้ได้จริง:** ครอบคลุมตั้งแต่รวบรวมโจทย์โครงงาน ไปจนถึงบทที่ 1–3 และรายการอ้างอิง
+- **ใช้ได้จริง:** ครอบคลุมตั้งแต่รวบรวมโจทย์โครงงาน ไปจนถึงบทที่ 1–5 และรายการอ้างอิง
 - **รับผิดชอบต่อผู้ใช้:** เน้นการตรวจสอบแหล่งข้อมูล ความถูกต้อง และความเป็นเจ้าของงาน
 - **พัฒนาร่วมกันได้:** เปิดรับข้อเสนอ การแก้ไข และสกิลใหม่จากชุมชน
 
@@ -24,7 +24,7 @@
 
 - **Claude Free / Pro / Max (chat, web, desktop, mobile):** อัปโหลดสกิลเป็น ZIP ที่ `Customize → Skills` หลังเปิด `Code execution and file creation`
 - **Claude Code:** เพิ่ม marketplace นี้ แล้วติดตั้ง plugin `project-skill` ด้วยสองคำสั่งด้านล่าง
-- **ChatGPT Work (รวมถึง ChatGPT chat ที่ติดตั้ง plugin):** รีโปนี้เป็น plugin ที่มี manifest และ 7 สกิลพร้อมติดตั้ง
+- **ChatGPT Work (รวมถึง ChatGPT chat ที่ติดตั้ง plugin):** รีโปนี้เป็น plugin ที่มี manifest และ 8 สกิลพร้อมติดตั้ง
 - **Codex:** ติดตั้งจากโฟลเดอร์ `skills/` บนเครื่องหรือในรีโปของคุณ
 
 ดูคู่มือแยกตามแพลตฟอร์มที่ [เว็บไซต์คู่มือ](https://project-skill-site.vercel.app/installation.html)
@@ -52,6 +52,7 @@ claude plugin install project-skill@sriwit-thai-skills
 | เขียนบทที่ 1: ที่มา วัตถุประสงค์ สมมติฐาน และขอบเขต | `thai-project-chapter1` |
 | สังเคราะห์เอกสารและงานวิจัยที่เกี่ยวข้อง | `thai-project-chapter2` |
 | วางวิธีดำเนินการวิจัย | `thai-project-chapter3` |
+| บทที่ 4–5 บทคัดย่อ และส่วนประกอบเล่ม | `thai-project-chapter4-5-and-extras` |
 | จัดรายการอ้างอิงแบบ APA ภาษาไทย | `thai-project-references` |
 | ร่างหนังสือราชการหรือปรับภาษาเชิงวิชาการ | `thai-official-academic-writing` |
 | จัดบรรทัดเอกสาร Word ภาษาไทย | `thai-word-line-fit` |
@@ -116,6 +117,28 @@ claude plugin install project-skill@sriwit-thai-skills
 
 ---
 
+### 8. `thai-project-chapter4-5-and-extras`
+
+**ไทย:** เขียน แก้ไข และตรวจบทที่ 4 ผลการศึกษา บทที่ 5 สรุป อภิปรายผล ข้อเสนอแนะ บทคัดย่อ กิตติกรรมประกาศ สารบัญ ภาคผนวก และข้อมูลผู้จัดทำ พร้อมสคริปต์คำนวณสถิติและตรวจภาษาทางการ
+
+**EN:** Writes and checks Chapters 4–5, the abstract, acknowledgements, tables of contents, appendices and author information for Thai projects, with bundled scripts for basic statistics and formal-register checks.
+
+---
+
+## ความปลอดภัย / Security scan
+
+ผลสแกนจาก [Skills Directory](https://www.skillsdirectory.com/authors/sriwitsumo)
+
+- `thai-official-academic-writing` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-official-academic-writing/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-official-academic-writing)
+- `thai-project-intake` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-intake/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-intake)
+- `thai-project-chapter1` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-chapter1/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-chapter1)
+- `thai-project-chapter2` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-chapter2/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-chapter2)
+- `thai-project-chapter3` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-chapter3/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-chapter3)
+- `thai-project-references` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-references/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-references)
+- `thai-word-line-fit` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-word-line-fit/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-word-line-fit)
+
+---
+
 ## ความเข้ากันได้
 
 ทุกสกิลเป็นไฟล์ Markdown ตามมาตรฐาน Agent Skills (`SKILL.md` พร้อม `reference/` และ `agents/` เมื่อจำเป็น) รีโปนี้มี plugin manifest เพื่อใช้กับ ChatGPT Work ด้วย
@@ -126,7 +149,7 @@ claude plugin install project-skill@sriwit-thai-skills
 | **Claude chat** (web, desktop, mobile) | ✅ | ใช้สกิลที่เปิดไว้ใน `Customize → Skills` |
 | **Claude Code** | ✅ | ติดตั้งผ่าน Claude Plugin Marketplace หรือใช้โฟลเดอร์ใน `skills/` |
 | **Claude Cowork** | ✅ | ใช้โฟลเดอร์ใน `skills/` ตาม workspace ที่เปิดใช้งาน |
-| **ChatGPT Work** | ✅ | ติดตั้ง plugin `project-skill` ซึ่งรวม 7 สกิล |
+| **ChatGPT Work** | ✅ | ติดตั้ง plugin `project-skill` ซึ่งรวม 8 สกิล |
 | **ChatGPT chat** | ✅ | ใช้ plugin เดียวกันหลังติดตั้งใน ChatGPT |
 | Gemini / Copilot / Perplexity | ไม่ได้ทดสอบ | ไม่มีคู่มือติดตั้งสำหรับโปรเจกต์นี้ |
 
@@ -161,7 +184,7 @@ claude plugin install project-skill@sriwit-thai-skills
 
 ## ค้นหาโปรเจกต์นี้
 
-คำค้นที่เกี่ยวข้อง: **Thai academic writing, Claude Skills, Thai research project, APA 7 Thai, official correspondence, Thai Word typography, โครงงานวิจัย, หนังสือราชการ, บทที่ 1–3, รายการอ้างอิง**
+คำค้นที่เกี่ยวข้อง: **Thai academic writing, Claude Skills, Thai research project, APA 7 Thai, official correspondence, Thai Word typography, โครงงานวิจัย, หนังสือราชการ, บทที่ 1–5, รายการอ้างอิง**
 
 > กว่าจะทำสกิลหนึ่งชุดให้ทุกคนหยิบไปใช้ได้ ต้องออกแบบขั้นตอน เขียนคู่มือ ทดสอบ และดูแลต่อเนื่อง
 
@@ -196,7 +219,7 @@ claude plugin install project-skill@sriwit-thai-skills
 # เพิ่ม catalog ของ project-skill ครั้งเดียว
 claude plugin marketplace add sriwitsumo/project-skill
 
-# ติดตั้งทั้งชุด 7 skills
+# ติดตั้งทั้งชุด 8 skills
 claude plugin install project-skill@sriwit-thai-skills
 ```
 
@@ -224,6 +247,7 @@ cp -R skills/thai-project-intake            ~/.claude/skills/
 cp -R skills/thai-project-chapter1          ~/.claude/skills/
 cp -R skills/thai-project-chapter2          ~/.claude/skills/
 cp -R skills/thai-project-chapter3          ~/.claude/skills/
+cp -R skills/thai-project-chapter4-5-and-extras ~/.claude/skills/
 
 # 4. ตรวจสอบ
 ls ~/.claude/skills/
@@ -251,11 +275,11 @@ cp -R skills/thai-project-chapter1 .claude/skills/
 3. ใน Claude: `Customize → Skills → + Create skill → Upload a skill`
 4. เลือก ZIP แล้วเปิดใช้งานสกิลนั้นในรายการ Skills
 
-หากใช้ Terminal ให้สร้าง ZIP ทั้ง 7 สกิลพร้อมกันด้วย `bash scripts/package-claude-skills.sh` แล้วเลือกไฟล์จาก `dist/claude-skills/`
+หากใช้ Terminal ให้สร้าง ZIP ทั้ง 8 สกิลพร้อมกันด้วย `bash scripts/package-claude-skills.sh` แล้วเลือกไฟล์จาก `dist/claude-skills/`
 
 ### วิธีที่ 4 — ChatGPT Work / ChatGPT chat
 
-รีโปนี้จัดเป็น plugin แล้ว: `.codex-plugin/plugin.json` อ้างถึง `skills/` ทั้ง 7 สกิล สร้าง plugin archive ด้วย `bash scripts/package-plugin.sh` แล้วเพิ่ม `dist/project-skill-plugin.zip` ผ่านหน้า Customize/Plugins ของ ChatGPT Work ตามสิทธิ์ของ workspace จากนั้นเปิด plugin `project-skill` ก่อนเริ่มแชตใหม่
+รีโปนี้จัดเป็น plugin แล้ว: `.codex-plugin/plugin.json` อ้างถึง `skills/` ทั้ง 8 สกิล สร้าง plugin archive ด้วย `bash scripts/package-plugin.sh` แล้วเพิ่ม `dist/project-skill-plugin.zip` ผ่านหน้า Customize/Plugins ของ ChatGPT Work ตามสิทธิ์ของ workspace จากนั้นเปิด plugin `project-skill` ก่อนเริ่มแชตใหม่
 
 ### Claude Cowork
 
@@ -339,6 +363,11 @@ project-skill/
 ├── skills/thai-project-chapter3/
 │   ├── SKILL.md
 │   └── README.md
+├── skills/thai-project-chapter4-5-and-extras/
+│   ├── SKILL.md
+│   ├── README.md
+│   ├── reference/
+│   └── scripts/
 └── skills/thai-project-intake/
     ├── SKILL.md
     └── README.md

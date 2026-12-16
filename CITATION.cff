@@ -8,4 +8,5 @@ authors:
     given-names: Sriwit
 repository-code: "https://github.com/sriwitsumo/project-skill"
 license: MIT
-date-released: 2026-09-04
+version: 1.1.0
+date-released: 2026-12-16

@@ -13,6 +13,17 @@
 
 เริ่มอ่าน: [คู่มือ Claude Skill เขียนโครงงานภาษาไทยใน GitHub](GUIDE_TH.md) · [คู่มือออนไลน์](https://project-skill-site.vercel.app/claude-skill-thai-project.html) · [วิธีติดตั้ง](https://project-skill-site.vercel.app/installation.html) · สำหรับผู้ดูแลเว็บไซต์: [project-skill-site (private)](https://github.com/sriwitsumo/project-skill-site)
 
+## มีอะไรใหม่ใน 1.1.0
+
+- เพิ่มสกิล [`thai-project-chapter4-5-and-extras`](skills/thai-project-chapter4-5-and-extras/README.md) สำหรับบทที่ 4–5 บทคัดย่อ กิตติกรรมประกาศ สารบัญ ภาคผนวก และข้อมูลผู้จัดทำ
+- มีสคริปต์คำนวณสถิติพื้นฐานและตรวจคำภาษาพูดในร่าง (ต้องมี Python 3)
+- ผู้ที่ติดตั้งผ่าน Claude Code อยู่แล้ว อัปเดตด้วยสองคำสั่งนี้ แล้วเปิด Claude Code ใหม่
+
+```bash
+claude plugin marketplace update sriwit-thai-skills
+claude plugin update project-skill@sriwit-thai-skills
+```
+
 ## จุดเด่น
 
 - **ออกแบบเพื่อภาษาไทย:** ใช้รูปแบบภาษาไทย งานวิชาการ และบริบทการศึกษาไทยเป็นแกนหลัก

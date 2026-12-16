@@ -19,4 +19,6 @@
 
 คู่มือ: https://project-skill-site.vercel.app/
 
+Privacy policy (ความเป็นส่วนตัว): https://project-skill-site.vercel.app/privacy.html
+
 สัญญาอนุญาต MIT

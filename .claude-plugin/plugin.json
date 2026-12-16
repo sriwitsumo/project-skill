@@ -26,5 +26,7 @@
     "./skills/thai-project-references",
     "./skills/thai-official-academic-writing",
     "./skills/thai-word-line-fit"
-  ]
+  ],
+  "privacyPolicyUrl": "https://project-skill-site.vercel.app/privacy.html",
+  "supportUrl": "https://github.com/sriwitsumo/project-skill/issues"
 }

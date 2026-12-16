@@ -145,6 +145,7 @@ claude plugin install project-skill@sriwit-thai-skills
 - `thai-project-chapter1` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-chapter1/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-chapter1)
 - `thai-project-chapter2` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-chapter2/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-chapter2)
 - `thai-project-chapter3` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-chapter3/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-chapter3)
+- `thai-project-chapter4-5-and-extras` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-chapter4-5-and-extras/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-chapter4-5-and-extras)
 - `thai-project-references` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-project-references/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-project-references)
 - `thai-word-line-fit` [![Security grade on Skills Directory](https://www.skillsdirectory.com/api/skills/sriwitsumo-thai-word-line-fit/badge)](https://www.skillsdirectory.com/skills/sriwitsumo-thai-word-line-fit)
 

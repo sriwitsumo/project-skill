@@ -4,15 +4,15 @@
     "name": "Sriwit Rujirawatanakul"
   },
   "metadata": {
-    "description": "Claude Code plugin marketplace for Thai academic projects, APA references, official documents, and Thai Word formatting.",
-    "version": "1.1.0"
+    "description": "Claude Code plugin marketplace for Thai university-level academic projects, APA references, official documents, and Thai Word formatting.",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "project-skill",
       "source": "./",
-      "description": "8 Agent Skills ภาษาไทยสำหรับโครงงานวิจัย บทที่ 1–5 APA 7 หนังสือราชการ และ Word",
-      "version": "1.1.0",
+      "description": "8 Agent Skills ภาษาไทยระดับอุดมศึกษา สำหรับโครงงานวิจัย บทที่ 1–5 APA 7 หนังสือราชการ และ Word",
+      "version": "1.2.0",
       "author": {
         "name": "Sriwit Rujirawatanakul"
       },

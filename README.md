@@ -9,9 +9,16 @@
 
 **Claude Skill เขียนโครงงานภาษาไทย** ชุดนี้ช่วยจัดกระบวนการตั้งแต่เก็บโจทย์ก่อนเขียน ร่างบทที่ 1–5 ตรวจรายการอ้างอิง APA ไปจนถึงจัดเอกสาร Word โดยแยกเป็น 8 สกิลที่เลือกใช้ตามขั้นตอนงานได้
 
-ออกแบบเพื่อผู้เรียน ผู้สอน และผู้ทำงานภาษาไทยโดยเฉพาะ — ตั้งแต่เก็บโจทย์โครงงาน เขียนบทที่ 1–5 จัดรายการอ้างอิง ไปจนถึงจัดบรรทัด Word ให้สวยและถูกต้อง
+**ผู้ใช้เป้าหมาย:** นักศึกษาระดับอุดมศึกษา อาจารย์ นักวิจัย และคนทำงาน อายุ 18 ปีขึ้นไป ไม่ได้ออกแบบสำหรับโครงงานระดับโรงเรียน
+
+ออกแบบเพื่องานวิชาการภาษาไทยโดยเฉพาะ — ตั้งแต่เก็บโจทย์โครงงาน เขียนบทที่ 1–5 จัดรายการอ้างอิง ไปจนถึงจัดบรรทัด Word ให้สวยและถูกต้อง
 
 เริ่มอ่าน: [คู่มือ Claude Skill เขียนโครงงานภาษาไทยใน GitHub](GUIDE_TH.md) · [คู่มือออนไลน์](https://project-skill-site.vercel.app/claude-skill-thai-project.html) · [วิธีติดตั้ง](https://project-skill-site.vercel.app/installation.html) · สำหรับผู้ดูแลเว็บไซต์: [project-skill-site (private)](https://github.com/sriwitsumo/project-skill-site)
+
+## มีอะไรใหม่ใน 1.2.0
+
+- ปรับทั้งชุดให้เป็นงานระดับอุดมศึกษาและงานวิจัย (18 ปีขึ้นไป): คำถามเก็บโจทย์ แบบฟอร์มเล่ม บทที่ 5 และตัวอย่างประกอบ
+- โครงงานระดับโรงเรียนอยู่นอกขอบเขตของสกิลชุดนี้แล้ว
 
 ## มีอะไรใหม่ใน 1.1.0
 
@@ -82,9 +89,9 @@ claude plugin install project-skill@sriwit-thai-skills
 
 ### 2. `thai-project-references`
 
-**ไทย:** จัดทำหัวข้อ "รายการอ้างอิง" / "เอกสารอ้างอิง" / "บรรณานุกรม" ท้ายเล่มโครงงานหรืองานวิจัยภาษาไทยระดับมัธยมปลายถึงอุดมศึกษา โดยรวบรวมแหล่งอ้างอิงทั้งหมดที่ใช้ในบทที่ 1–3 มาจัดรูปแบบตามหลัก APA แบบไทย เรียงลำดับตัวอักษรถูกต้อง และตรวจสอบว่าการอ้างอิงในเนื้อหาทุกจุดมีรายการตรงกันครบ 1:1
+**ไทย:** จัดทำหัวข้อ "รายการอ้างอิง" / "เอกสารอ้างอิง" / "บรรณานุกรม" ท้ายเล่มโครงงานหรืองานวิจัยภาษาไทยระดับอุดมศึกษา โดยรวบรวมแหล่งอ้างอิงทั้งหมดที่ใช้ในบทที่ 1–3 มาจัดรูปแบบตามหลัก APA แบบไทย เรียงลำดับตัวอักษรถูกต้อง และตรวจสอบว่าการอ้างอิงในเนื้อหาทุกจุดมีรายการตรงกันครบ 1:1
 
-**EN:** Builds the end-of-document reference list (รายการอ้างอิง / เอกสารอ้างอิง / บรรณานุกรม) for Thai high-school-to-university projects. Formats every source in Thai-style APA, sorts correctly (Thai block first, English block second), and verifies a strict 1:1 match between in-text citations and list entries.
+**EN:** Builds the end-of-document reference list (รายการอ้างอิง / เอกสารอ้างอิง / บรรณานุกรม) for Thai university-level projects. Formats every source in Thai-style APA, sorts correctly (Thai block first, English block second), and verifies a strict 1:1 match between in-text citations and list entries.
 
 ---
 
@@ -98,9 +105,9 @@ claude plugin install project-skill@sriwit-thai-skills
 
 ### 4. `thai-project-chapter1`
 
-**ไทย:** เขียนบทที่ 1 ของโครงงานวิจัยภาษาไทยระดับมัธยมปลายถึงอุดมศึกษา ครอบคลุมที่มาและความสำคัญของปัญหา วัตถุประสงค์ สมมติฐาน ขอบเขต นิยามศัพท์ และประโยชน์ที่คาดว่าจะได้รับ โดยใช้ภาษาวิชาการไทยที่ถูกต้องตามรูปแบบของสถาบัน
+**ไทย:** เขียนบทที่ 1 ของโครงงานวิจัยภาษาไทยระดับอุดมศึกษา ครอบคลุมที่มาและความสำคัญของปัญหา วัตถุประสงค์ สมมติฐาน ขอบเขต นิยามศัพท์ และประโยชน์ที่คาดว่าจะได้รับ โดยใช้ภาษาวิชาการไทยที่ถูกต้องตามรูปแบบของสถาบัน
 
-**EN:** Writes Chapter 1 of Thai research projects (high school to university level), covering background and significance, objectives, hypotheses, scope, term definitions, and expected benefits. Uses formal Thai academic language following the institution's required format.
+**EN:** Writes Chapter 1 of Thai research projects (university level), covering background and significance, objectives, hypotheses, scope, term definitions, and expected benefits. Uses formal Thai academic language following the institution's required format.
 
 ---
 

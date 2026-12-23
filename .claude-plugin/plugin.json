@@ -1,7 +1,7 @@
 {
   "name": "project-skill",
   "description": "8 Agent Skills ภาษาไทยระดับอุดมศึกษา สำหรับเก็บโจทย์โครงงาน เขียนบทที่ 1–5 จัด APA 7 หนังสือราชการ และเอกสาร Word",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": {
     "name": "Sriwit Rujirawatanakul"
   },
